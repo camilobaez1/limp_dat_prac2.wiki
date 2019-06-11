@@ -14,4 +14,4 @@ _cbaezr-PRAC2.docx:_ Archivo de word con las respuestas a la practica.
 
 _BlackFriday.csv:_ Datasets utilizado en la practica.
 
-_BlackFriday_res.csv:_ Datasets resultado.
+_BlackFriday_clean.zip:_ Archivo comprimido con el datasets resultado.
