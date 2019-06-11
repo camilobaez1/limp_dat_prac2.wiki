@@ -10,7 +10,7 @@ La actividad ha sido realizada de manera individual por Camilo Octavio Baez Ramo
 
 _code.rdm:_ Archivo de codigo fuente donde se ejecutaron las instrucciones requeridas para responder las preguntas de la practica.
 
-_cbaezr-PRAC2.docx:_ Archivo de word con las respuestas a la practica.
+_cbaezr-PRAC2.pdf:_ Archivo de word con las respuestas a la practica.
 
 _BlackFriday.csv:_ Datasets utilizado en la practica.
 
